@@ -86,3 +86,5 @@ When loading a template, you can specify multiple template names and the first t
     >>> loader.render("template.html", "fallback-template.html", message="Hello world")
 
 The template loader caches all compiled templates, so it's nice and fast. Template directories are checked from left to right, in the order that they are specified.
+
+Make sure that directories are separated using a forward slash '/', even on Windows.
