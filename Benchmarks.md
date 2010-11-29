@@ -16,7 +16,7 @@ Moody looks to be very fast indeed.
 
 ## Why so fast?
 
-The comparison is made trickier by Django running on the Python 2.6 interpreter, while moody-templates runs on Python 3. However, there are some key features of moody-templates that make it particularly high performance:
+The comparison is made tricky by Django running on the Python 2.6 interpreter, while moody-templates runs on Python 3. However, there are some key features of moody-templates that make it particularly high performance:
 
 *   An efficient, zero-copy template buffer.
 *   Extensive use of compiled native Python expressions.
