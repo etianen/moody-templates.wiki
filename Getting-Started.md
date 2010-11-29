@@ -1,21 +1,22 @@
 **moody-templates** is really easy to use.
 
     >>> import moody
-    >>>
+    
     >>> moody.render("{{message}}", message="Hello world")
     "Hello World".
     
 Here's a more complex template:
 
-    TEMPLATE = """
-        <h1>{{title}}</h1>
-        <ul>
-            {% for item in items %}
-                <li>{{items}}</li>
-            {% endfor %}
-        </ul>
-    """
-    moody.render(TEMPLATE, title="Hello world", items=["foo", "bar"])
+    >>> TEMPLATE = """
+            <h1>{{title}}</h1>
+            <ul>
+                {% for item in items %}
+                    <li>{{items}}</li>
+                {% endfor %}
+            </ul>
+        """
+        
+    >>> moody.render(TEMPLATE, title="Hello world", items=["foo", "bar"])
     
 The above template would be rendered as:
 
