@@ -41,7 +41,7 @@ For convenience and performance, moody-templates allows you to compile template 
     >>> template.render(message="Hello world")
     "<h1>Hello world</h1>"
     
-For easy debugging, you can give a compiled template a name.
+For easy debugging, you can give your compiled template a name.
 
     >>> template = moody.compile("<h1>{{message}}</h1>", name="template.html")
     
