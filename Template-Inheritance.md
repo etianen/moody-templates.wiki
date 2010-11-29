@@ -70,4 +70,4 @@ This template would be rendered to:
         </body>
     </html>
     
-The important thing to note is the {% super %} tag. This will be replaced with the value of the block in the parent template, allowing you to further build on the inherited value.
+The important thing to note is the {% super %} tag. This will be replaced with the contents of the block in the parent template, allowing you to further build on the inherited value.
