@@ -1,6 +1,6 @@
 Most template engines come with a huge list of built-in tags, and expose complex APIs for building new ones. **moody-templates** is different.
 
-Because moody-templates allows native Python expressions to be used in your template, writing a new template tag is often a case of writing a normal Python function and using it in your template.
+Because moody-templates allows native Python expressions to be used in your template, writing a new template tag is often a case of writing a normal Python function.
 
     {% from your_module import your_function %}
     
