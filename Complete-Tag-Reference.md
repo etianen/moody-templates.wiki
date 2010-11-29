@@ -1,27 +1,27 @@
 **moody-templates** ships with a comprehensive set of built-in tags.
 
 
-## {% block %} tag
+## block
 
-The {% block %} tag defines an inheritable chunk of template.
+Defines an inheritable chunk of template.
 
     {% block name %}Hello world{% endblock %}
     
 Please see [[Template Inheritance]] for more information.
 
 
-## {% extends %} tag
+## extends
 
-The {% extends %} tag allows a template to inherit layout from a parent template.
+Allows a template to inherit layout from a parent template.
 
     {% extends "parent-template.html" %}
     
 Please see [[Template Inheritance]] for more information.
 
 
-## {% for %} tag
+## for
 
-The {% for %} tag works just like a normal Python 'for' statement.
+Loops over items in a list.
 
     {% for item in list %}
         {{item}}
@@ -34,9 +34,9 @@ You can also expand lists into variables, like so:
     {% endfor %}
 
 
-## {% if %} tag
+## if
 
-The {% if %} tag works just like a normal Python 'if' statement.
+Renders a template block if an expression evaluates to 'True'.
 
     {% if name == "Dave" %}
         Hello Dave
@@ -47,42 +47,42 @@ The {% if %} tag works just like a normal Python 'if' statement.
     {% endif %}
     
     
-## {% import %} tag
+## import
 
-The {% import %} tag works just like a normal Python 'import' statement.
+Load standard Python modules and functions into the template.
 
     {% import moody %}
     {% from moody import render %}
     
     
-## {% include %} tag
+## include
 
-The {% include %} tag allows you to include one template in another.
+Include the content of one template in another.
 
     {% include "inner.html" %}
     
-To include a template by name, you must have loaded the template from a [template loader][].
+To include another template by name, you must have loaded the template from a [template loader][].
 
 [template loader]: http://github.com/etianen/wiki/template-loaders
     
  
-## {% render %} tag
+## render
 
-The {% render %} tag outputs a value without any autoescaping.
+Outputs a value without any autoescaping.
 
     {% render '<a href="http://www.example.com">Example</a>' %}
     
     
-## {% set %} tag
+## set
 
-The {% set %} tag sets a value in the template.
+Sets a value in the template.
 
     {% set "Dave Hall" as name %}
     
 
-## {% super %} tag
+## super
 
-The {% super %} tag includes content from a parent template block into this one.
+Includes content from a parent template block.
 
     {% block name %}
         {% super %}
