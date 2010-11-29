@@ -19,4 +19,3 @@
 * [[Getting Started]]
 * [[Complete Tag Reference]]
 * [[Template Inheritance]]
-* [[Template Loaders]]
