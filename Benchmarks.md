@@ -2,11 +2,17 @@ Benchmarks are really difficult to get right, so take everything on this page wi
 
 The benchmark consisted of rendering a template with a 24-item loop and three levels of inheritance. Both Django and moody-templates were configured using caching template loaders for performance. The benchmark was repeated 10000 times and the best of three runs was reported. Both engines had a single dry-run before rendering to prime their cache.
 
+
+## The results
+
 **Django templates:** 10.71 seconds
 
 **moody-templates:** 2.42 seconds
 
 Moody looks to be very fast indeed.
+
+
+## Why so fast?
 
 The comparison is made trickier by Django running on the Python 2.6 interpreter, while moody-templates runs on Python 3. However, there are some key features of moody-templates that make it particularly high performance:
 
