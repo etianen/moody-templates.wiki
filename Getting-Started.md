@@ -1,5 +1,7 @@
 **moody-templates** is really easy to use.
 
+## The 'Hello world' of moody templates
+
     import moody
     moody.render("{{test}}", test="Hello world")  # Returns "Hello World".
     
