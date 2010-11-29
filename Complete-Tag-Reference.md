@@ -5,7 +5,9 @@
 
 Defines an inheritable chunk of template.
 
-    {% block name %}Hello world{% endblock %}
+    {% block name %}
+        Hello world
+    {% endblock %}
     
 Please see [[Template Inheritance]] for more information.
 
