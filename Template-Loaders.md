@@ -1,4 +1,4 @@
-The most convenient way of using moody-templates is to create a directory and load template files from there.
+The most convenient way to use moody-templates is to create a directory and load template files from there.
 
     >>> loader = moody.make_loader("/path/to/your/templates")
     
