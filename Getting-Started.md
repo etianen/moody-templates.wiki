@@ -3,7 +3,7 @@
     import moody
     moody.render("{{test}}", test="Hello world")  # Returns "Hello World".
     
-A template consists of a simple string containing a number of tags and variables. Here's a more complex template to show you what this means.
+Here's a more complex template:
 
     TEMPLATE = """
         <h1>{{title}}</h1>
