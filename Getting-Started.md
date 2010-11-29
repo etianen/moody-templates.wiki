@@ -1,6 +1,6 @@
 **moody-templates** is really easy to use.
 
-    >>> import moody
+    &gt;>> import moody
     >>>
     >>> moody.render("{{message}}", message="Hello world")
     "Hello World".
