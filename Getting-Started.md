@@ -1,7 +1,9 @@
 **moody-templates** is really easy to use.
 
     import moody
-    moody.render("{{message}}", message="Hello world")  # "Hello World".
+    
+    moody.render("{{message}}", message="Hello world")
+    # "Hello World".
     
 Here's a more complex template:
 
@@ -34,16 +36,25 @@ You can find a complete guide to all available tags in the [[Complete Tag Refere
 For convenience and performance, moody-templates allows you to compile template strings into compiled Template objects for future re-use.
 
     template = moody.compile("<h1>{{message}}</h1>")
-    template.render(message="Hello world")  # "<h1>Hello world</h1>"
+    
+    template.render(message="Hello world")
+    # "<h1>Hello world</h1>"
     
 For easy debugging, you can give a compiled template a name.
 
     template = moody.compile("<h1>{{message}}</h1>", name="template.html")
+    
     try:
+    
         template.render()
+        
     except moody.TemplateError as ex:
-        str(ex)  # "name 'message' is not defined ['template.html' on line 1]"
-        ex.__cause__  # NameError("name 'message' is not defined",)
+    
+        str(ex)
+        # "name 'message' is not defined ['template.html' on line 1]"
+        
+        ex.__cause__
+        # NameError("name 'message' is not defined",)
         
 
 ## Autoescaping
@@ -52,12 +63,16 @@ Autoescaping values is important for rendering html templates. If your template 
 autoescaping will be enabled for the template.
 
     template = moody.compile("<h1>{{message}}</h1>")
-    template.render(message="<b>Hello</b> world")  # "<h1>&lt;b&gt;Hello&lt;/b&gt; world</h1>"
+    
+    template.render(message="<b>Hello</b> world")
+    # "<h1>&lt;b&gt;Hello&lt;/b&gt; world</h1>"
     
 Sometimes you don't want to autoescape a value. In this case, just use the {% render %} tag.
 
     template = moody.compile("<h1>{% render message %}</h1>")
-    template.render(message="<b>Hello</b> world")  # "<h1><b>Hello</b> world</h1>"
+    
+    template.render(message="<b>Hello</b> world")
+    # "<h1><b>Hello</b> world</h1>"
     
     
 ## Template loaders
@@ -65,6 +80,7 @@ Sometimes you don't want to autoescape a value. In this case, just use the {% re
 It's much more convenient to load templates from disk than embedding them as strings in your python source code.
 
     loader = moody.make_loader("/your/template/dir", "/other/template/dir")
+    
     loader.render("template.html", message="Hello world")
 
 When loading a template, you can specify multiple template names and the first template that exists will be rendered.
