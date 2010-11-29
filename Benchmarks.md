@@ -1,9 +1,10 @@
 Benchmarks are really difficult to get right, so take everything on this page with a pinch of salt. Nevertheless, for the performance-crazy coders out there, here's a simple benchmark that compares moody-templates to Django templates.
 
-The benchmark consisted of rendering a template with a 24-item loop and three levels of inheritance. Both Django and moody-templates were configured using caching template loaders for performance. The benchmark was repeated 10000 times and the best of three runs was reported.
+The benchmark consisted of rendering a template with a 24-item loop and three levels of inheritance. Both Django and moody-templates were configured using caching template loaders for performance. The benchmark was repeated 10000 times and the best of three runs was reported. Both engines had a single dry-run before rendering to prime their cache.
 
 **Django templates:** 10.71 seconds
-**moody:** 2.42 seconds
+
+**moody-templates:** 2.42 seconds
 
 Moody looks to be very fast indeed.
 
@@ -12,3 +13,4 @@ The comparison is made trickier by Django running on the Python 2.6 interpreter,
 *   An efficient, zero-copy template buffer.
 *   Extensive use of compiled native Python expressions.
 
+**Disclaimer:** I love Django, and use it daily. moody-templates is an attempt to bring the best of Django templates to Python 3.
