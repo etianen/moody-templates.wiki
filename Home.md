@@ -1,10 +1,15 @@
 **moody-templates** is a fast and powerful template engine for Python 3.
 
+    {% for name in ["world", "dave",] %}
+        Hello {{name}}
+    {% endfor %}
+    
+
 ## Features
 
 *   Easy to use.
 *   High performance.
-*   Supports template inheritance.
+*   Template inheritance.
 *   Supports native python expressions.
 *   Extensible template macros.
 
