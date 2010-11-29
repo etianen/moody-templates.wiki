@@ -19,3 +19,10 @@
 * [[Getting Started]]
 * [[Complete Tag Reference]]
 * [[Template Inheritance]]
+* [[Template Loaders]]
+
+
+# Further reading
+
+* [[Creating new tags]]
+* [[Benchmarks]]
