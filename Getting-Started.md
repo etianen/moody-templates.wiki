@@ -34,7 +34,7 @@ You can find a complete guide to all available tags in the [[Complete Tag Refere
 
 ## Compiled templates
 
-For convenience and performance, moody-templates allows you to compile template strings into Template objects for future use.
+For convenience and performance, moody-templates allows you to compile template strings for future use.
 
     >>> template = moody.compile("<h1>{{message}}</h1>")
     
