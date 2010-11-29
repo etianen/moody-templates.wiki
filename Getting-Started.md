@@ -34,7 +34,7 @@ You can find a complete guide to all available tags in the [[Complete Tag Refere
 
 ## Compiled templates
 
-For convenience and performance, moody-templates allows you to compile template strings into compiled Template objects for future re-use.
+For convenience and performance, moody-templates allows you to compile template strings into Template objects for future use.
 
     >>> template = moody.compile("<h1>{{message}}</h1>")
     
@@ -78,12 +78,12 @@ Sometimes you don't want to autoescape a value. In this case, just use the {% re
 
 It's much more convenient to load templates from disk than embedding them as strings in your python source code.
 
-    loader = moody.make_loader("/your/template/dir", "/other/template/dir")
+    >>> loader = moody.make_loader("/your/template/dir", "/other/template/dir")
     
-    loader.render("template.html", message="Hello world")
+    >>> loader.render("template.html", message="Hello world")
 
 When loading a template, you can specify multiple template names and the first template that exists will be rendered.
 
-    loader.render("template.html", "fallback-template.html", message="Hello world")
+    >>> loader.render("template.html", "fallback-template.html", message="Hello world")
 
 The template loader caches all compiled templates, so it's nice and fast. Template directories are checked from left to right, in the order that they are specified.
