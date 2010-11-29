@@ -1,0 +1,15 @@
+Most template engines come with a huge list of built-in tags, and expose complex APIs for building new ones. moody-templates is different.
+
+Because moody-templates allows native Python expressions to be used in your template, writing a new template tag is often a case of writing a normal Python function and using it in your template.
+
+    {% from your_module import your_function %}
+    
+    {{ your_function(arg1, arg2) }}
+    
+If your function generates html, then you can use it with the {% render %} tag.
+
+    {% from your_module import your_function %}
+    
+    {% render your_function(arg1, arg2) %}
+    
+If you really want to create your own custom tag syntax (called a 'macro'), then you're best off checking out the moody-templates source code. It's very well documented.
