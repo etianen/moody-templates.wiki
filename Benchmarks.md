@@ -21,4 +21,4 @@ The comparison is made tricky by Django running on the Python 2.6 interpreter, w
 *   An efficient, zero-copy template buffer.
 *   Extensive use of compiled native Python expressions.
 
-**Disclaimer:** I love Django, and use it daily. moody-templates is an attempt to bring the best of Django templates to Python 3.
+**Disclaimer:** I love Django, and use it daily. moody-templates is my attempt to bring the best of Django templates to Python 3.
