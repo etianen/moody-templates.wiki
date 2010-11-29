@@ -51,7 +51,7 @@ Renders a template block if an expression evaluates to 'True'.
     
 ## import
 
-Load standard Python modules and functions into the template.
+Loads standard Python modules and functions into the template.
 
     {% import moody %}
     {% from moody import render %}
