@@ -46,7 +46,7 @@ Rendering this template will give:
         </body>
     </html>
     
-Looking at the example child template, you can see that it has been defined using an {% extends %} tag. This tells the template engine to load in the named template, and substitute in the new template blocks for the old.
+You can see the child template has been defined using an {% extends %} tag. This tells the template engine to load in the named template, and substitute in the new template blocks for the old.
 
 Because the child template does not define a title block, the default value from the parent is used instead.
 
