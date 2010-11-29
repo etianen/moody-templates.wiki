@@ -84,7 +84,7 @@ Sets a value in the template.
 
 ## super
 
-Includes content from a parent template block.
+Includes content from a parent template.
 
     {% block name %}
         {% super %}
