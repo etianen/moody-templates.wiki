@@ -37,6 +37,8 @@ You can give template loaders a list of possible templates to render, and they w
 
     >>> loader.render("template.html", "fallback.html", param1="foo", param2="bar")
     
+If none of the templates exist, then a TemplateNameError will be raised.
+    
     
 ## Autoescaping
 
