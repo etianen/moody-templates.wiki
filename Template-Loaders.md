@@ -33,7 +33,7 @@ Rather than overriding the entire third-party template, this new template will s
 
 ## Specifying fallback templates
 
-You can give a template loader a list of possible templates to render, and it will render the first one that exists.
+You can give template loaders a list of possible templates to render, and it will render the first one that exists.
 
     >>> loader.render("template.html", "fallback.html", param1="foo", param2="bar")
     
