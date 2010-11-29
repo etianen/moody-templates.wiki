@@ -1,7 +1,5 @@
 The most convenient way of using moody-templates is to create a directory and load template files from there.
 
-You can load templates from this directory by creating a template loader.
-
     >>> loader = moody.make_loader("/path/to/your/templates")
     
 Rendering a template from this directory is easy.
@@ -20,3 +18,4 @@ If you're using a set of third-party templates, and want to override some of the
     ...     "/path/to/third/party/templates"
     ... )
     
+This loader will try loading templates
