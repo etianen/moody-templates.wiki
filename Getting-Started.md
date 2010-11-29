@@ -60,9 +60,9 @@ Sometimes you don't want to autoescape a value. In this case, just use the {% re
     template.render(message="<b>Hello</b> world")  # "<h1><b>Hello</b> world</h1>"
     
     
-## Loading templates
+## Template loaders
 
-It's much more convenient to load templates from disk than embedding them in your python source code.
+It's much more convenient to load templates from disk than embedding them as strings in your python source code.
 
     loader = moody.make_loader("/your/template/dir", "/other/template/dir")
     loader.render("template.html", message="Hello world")
