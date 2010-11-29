@@ -74,6 +74,8 @@ Outputs a value without any autoescaping.
 
     {% render '<a href="http://www.example.com">Example</a>' %}
     
+Please see [[Autoescaping]] for more information.
+    
     
 ## set
 

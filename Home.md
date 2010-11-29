@@ -24,5 +24,6 @@
 
 # Further reading
 
+* [[Autoescaping]]
 * [[Creating new tags]]
 * [[Benchmarks]]

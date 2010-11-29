@@ -6,6 +6,8 @@ Rendering a template from this directory is easy.
 
     >>> loader.render("template.txt", param="foo", other_param="bar")
 
+The template loader caches all compiled templates, so it's nice and fast.
+
 Make sure that directories are separated using a forward slash '/', even on Windows.
 
     
@@ -18,4 +20,26 @@ If you're using a set of third-party templates, and want to override some of the
     ...     "/path/to/third/party/templates"
     ... )
     
-This loader will try loading templates
+This loader will try loading templates from your template directory first, falling back to the third-party templates. To overrde a third-party template, simply create your a template of your own with the same filename.
+
+Overriding a third party template entirely is often overkill. Instead, you can create a template that extends a third-party template using template inheritance.
+
+    {% extends __super__ %}
+    
+    {% block name %}Hello world{% endblock %}
+    
+Rather than overriding the third-party template, this new template will simply override a single block. For more information, please see [[Template Inheritance]].
+
+
+## Specifying fallback templates
+
+You can give a template loader a list of possible templates to render, and it will render the first one that exists.
+
+    >>> loader.render("template.html", "fallback.html", param1="foo", param2="bar")
+    
+    
+## Autoescaping
+
+If the template you load ends in '.html', '.htm', '.xhtml' or '.xml' , then it will be loaded with autoescaping enabled. This means that any template variables will be escaped before rendering.
+
+Please see [[Autoescaping]] for more information.
