@@ -77,14 +77,12 @@ Sometimes you don't want to autoescape a value. In this case, just use the {% re
 
 It's much more convenient to load templates from disk than embedding them as strings in your python source code.
 
-    >>> loader = moody.make_loader("/your/template/dir", "/other/template/dir")
+    >>> loader = moody.make_loader("/your/template/dir")
     
     >>> loader.render("template.html", message="Hello world")
-
-When loading a template, you can specify multiple template names and the first template that exists will be rendered.
-
-    >>> loader.render("template.html", "fallback-template.html", message="Hello world")
-
-The template loader caches all compiled templates, so it's nice and fast. Template directories are checked from left to right, in the order that they are specified.
+    
+The template loader caches all compiled templates, so it's nice and fast.
 
 Make sure that directories are separated using a forward slash '/', even on Windows.
+
+Find out more in [[Template Loaders]].
