@@ -2,7 +2,7 @@ The most convenient way to use moody-templates is to create a directory and load
 
     >>> loader = moody.make_loader("/path/to/your/templates")
     
-Rendering a template from this directory is easy.
+Rendering a template from a loader is easy.
 
     >>> loader.render("template.txt", param="foo", other_param="bar")
 
