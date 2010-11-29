@@ -58,8 +58,7 @@ For easy debugging, you can give a compiled template a name.
 
 ## Autoescaping
 
-Autoescaping values is important for rendering html templates. If your template name ends with '.html' or '.htm',
-autoescaping will be enabled for the template.
+Autoescaping important for rendering html templates. If your template name ends with '.html' or '.htm', autoescaping will be enabled for the template.
 
     >>> template = moody.compile("<h1>{{message}}</h1>")
     
