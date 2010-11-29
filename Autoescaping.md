@@ -1,4 +1,4 @@
-Autoescaping is important when rendering HTML template to ensure that no unintentional HTML tags are rendered.
+Autoescaping is important when rendering HTML templates, as it ensures that no unintentional HTML tags are rendered.
 
 Creating a template whose name ends with '.html', '.htm', '.xhtml' or '.xml' will enable autoescaping for the template. This means that any variables will be automatically escaped before rendering.
 
