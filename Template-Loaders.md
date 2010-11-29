@@ -28,7 +28,7 @@ Overriding a third party template entirely is often overkill. Instead, you can c
     
     {% block name %}Hello world{% endblock %}
     
-Rather than overriding the third-party template, this new template will simply override a single block. For more information, please see [[Template Inheritance]].
+Rather than overriding the entire third-party template, this new template will simply override a single block. For more information, please see [[Template Inheritance]].
 
 
 ## Specifying fallback templates
