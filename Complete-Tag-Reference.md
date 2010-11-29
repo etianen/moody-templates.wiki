@@ -59,7 +59,7 @@ Loads standard Python modules and functions into the template.
     
 ## include
 
-Include the content of one template in another.
+Includes the content of one template in another.
 
     {% include "inner.html" %}
     
