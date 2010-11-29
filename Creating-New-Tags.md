@@ -6,7 +6,7 @@ Because moody-templates allows native Python expressions to be used in your temp
     
     {{ your_function(arg1, arg2) }}
     
-If your function generates html, then you can use it with the {% render %} tag.
+If your function generates HTML, then you can use it with the {% render %} tag.
 
     {% from your_module import your_function %}
     
