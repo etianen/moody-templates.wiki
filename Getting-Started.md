@@ -67,10 +67,10 @@ Autoescaping important for rendering html templates. If your template name ends 
     
 Sometimes you don't want to autoescape a value. In this case, just use the {% render %} tag.
 
-    template = moody.compile("<h1>{% render message %}</h1>")
+    >>> template = moody.compile("<h1>{% render message %}</h1>")
     
-    template.render(message="<b>Hello</b> world")
-    # "<h1><b>Hello</b> world</h1>"
+    >>> template.render(message="<b>Hello</b> world")
+    "<h1><b>Hello</b> world</h1>"
     
     
 ## Template loaders
