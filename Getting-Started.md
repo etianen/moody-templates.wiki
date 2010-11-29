@@ -20,7 +20,7 @@ Here's a more complex template:
     
 The above template would be rendered as:
 
-    <h1>Hell world</h1>
+    <h1>Hello world</h1>
     <ul>
     
             <li>foo</li>
@@ -36,37 +36,35 @@ You can find a complete guide to all available tags in the [[Complete Tag Refere
 
 For convenience and performance, moody-templates allows you to compile template strings into compiled Template objects for future re-use.
 
-    template = moody.compile("<h1>{{message}}</h1>")
+    >>> template = moody.compile("<h1>{{message}}</h1>")
     
-    template.render(message="Hello world")
-    # "<h1>Hello world</h1>"
+    >>> template.render(message="Hello world")
+    "<h1>Hello world</h1>"
     
 For easy debugging, you can give a compiled template a name.
 
-    template = moody.compile("<h1>{{message}}</h1>", name="template.html")
+    >>> template = moody.compile("<h1>{{message}}</h1>", name="template.html")
     
-    try:
+    >>> try:
     
-        template.render()
+    ...     template.render()
         
-    except moody.TemplateError as ex:
+    ... except moody.TemplateError as ex:
     
-        str(ex)
-        # "name 'message' is not defined ['template.html' on line 1]"
-        
-        ex.__cause__
-        # NameError("name 'message' is not defined",)
-        
+    ...     str(ex)
+    
+    "name 'message' is not defined ['template.html' on line 1]"
+
 
 ## Autoescaping
 
 Autoescaping values is important for rendering html templates. If your template name ends with '.html' or '.htm',
 autoescaping will be enabled for the template.
 
-    template = moody.compile("<h1>{{message}}</h1>")
+    >>> template = moody.compile("<h1>{{message}}</h1>")
     
-    template.render(message="<b>Hello</b> world")
-    # "<h1>&lt;b&gt;Hello&lt;/b&gt; world</h1>"
+    >>> template.render(message="<b>Hello</b> world")
+    "<h1>&lt;b&gt;Hello&lt;/b&gt; world</h1>"
     
 Sometimes you don't want to autoescape a value. In this case, just use the {% render %} tag.
 
