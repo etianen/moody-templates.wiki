@@ -12,4 +12,4 @@ If your function generates html, then you can use it with the {% render %} tag.
     
     {% render your_function(arg1, arg2) %}
     
-If you really want to create your own custom tag syntax (called a 'macro'), then you're best off checking out the moody-templates source code. It's very well documented.
+If you really want to create your own custom tag syntax (called a 'macro'), then you should start checking out the moody-templates source code. It's very well documented, and there are many examples of how to define new template macros.
