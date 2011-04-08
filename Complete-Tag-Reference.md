@@ -68,11 +68,11 @@ To include another template by name, you must have loaded the template from a [t
 [template loader]: http://github.com/etianen/wiki/template-loaders
     
  
-## render
+## print
 
 Outputs a value without any autoescaping.
 
-    {% render '<a href="http://www.example.com">Example</a>' %}
+    {% print '<a href="http://www.example.com">Example</a>' %}
     
 Please see [[Autoescaping]] for more information.
     
