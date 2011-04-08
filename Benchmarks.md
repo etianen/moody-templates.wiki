@@ -3,13 +3,13 @@ Benchmarks are really difficult to get right, so take everything on this page wi
 
 ## The benchmark
 
-The benchmark consisted of rendering a template with a 24-item loop and three levels of inheritance. Both Django and moody-templates were configured using caching template loaders for performance. Both engines had a single dry-run before the benchmark to prime their cache.
+The benchmark consisted of rendering a template with a hundred item loop and two levels of inheritance. Both Django and moody-templates were configured using caching template loaders for performance. Both engines had a single dry-run before the benchmark to prime their cache.
 
-The benchmark was repeated 10000 times and the best of three runs was reported.
+The benchmark was repeated 1000 times and the best of three runs was reported.
 
-**Django templates:** 10.71 seconds
+**Django templates:** 5.43 seconds
 
-**moody-templates:** 2.42 seconds
+**moody-templates:** 0.73 seconds
 
 Moody looks to be very fast indeed.
 
