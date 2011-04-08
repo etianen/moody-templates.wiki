@@ -75,6 +75,22 @@ Outputs a value without any autoescaping.
     {% print '<a href="http://www.example.com">Example</a>' %}
     
 Please see [[Autoescaping]] for more information.
+
+
+## py
+
+Executes an arbitrary block of Python code.
+
+    {% py foo = "bar" %}
+
+Multi-line code blocks are also allowed, so long as they have consistent indentation.
+
+    {% py
+        foo = "bar"
+        bar = "foo"
+    %}
+    
+It should be noted however, that large blocks of Python in your code is not encouraged, and should ideally be confined to writing tricky pieces of view logic that would otherwise be impossible to express succinctly.
     
     
 ## set
