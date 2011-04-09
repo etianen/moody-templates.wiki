@@ -10,9 +10,9 @@ Creating this template with the name 'test.html' then rendering it with a messag
 
     <h1>&lt;b&gt;Hello world&lt;/b&gt;</h1>
     
-Sometimes you don't want to escape a template value. This is where the {% render %} tag comes in.
+Sometimes you don't want to escape a template value. This is where the {% print %} tag comes in.
 
-    <h1>{% render message %}</h1>
+    <h1>{% print message %}</h1>
     
 Now when you render this template, you will get:
 

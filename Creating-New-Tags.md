@@ -6,10 +6,10 @@ Because moody-templates allows native Python expressions to be used in your temp
     
     {{ your_function(arg1, arg2) }}
     
-If your function generates HTML, then you can use it with the {% render %} tag.
+If your function generates HTML, then you can use it with the {% print %} tag.
 
     {% from your_module import your_function %}
     
-    {% render your_function(arg1, arg2) %}
+    {% print your_function(arg1, arg2) %}
     
 If you really want to create your own custom tag syntax (called a 'macro'), then you should start by checking out the moody-templates source code. It's very well documented, and there are many examples of how to define new template macros.
