@@ -46,11 +46,8 @@ For easy debugging, you can give your compiled template a name.
     >>> template = moody.compile("<h1>{{message}}</h1>", name="template.html")
     
     >>> try:
-    
     ...     template.render()
-        
     ... except moody.TemplateError as ex:
-    
     ...     str(ex)
     
     "name 'message' is not defined ['template.html' on line 1]"
