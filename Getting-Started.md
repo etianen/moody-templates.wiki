@@ -11,7 +11,7 @@ Here's a more complex template:
             <h1>{{title}}</h1>
             <ul>
                 {% for item in items %}
-                    <li>{{items}}</li>
+                    <li>{{item}}</li>
                 {% endfor %}
             </ul>
         """
