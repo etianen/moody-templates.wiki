@@ -7,9 +7,9 @@ The benchmark consisted of rendering a template with a hundred item loop and two
 
 The benchmark was repeated 1000 times and the best of three runs was reported.
 
-**Django templates:** 5.43 seconds
+**Django templates:** 5.41 seconds
 
-**moody-templates:** 0.73 seconds
+**moody-templates:** 0.55 seconds
 
 Moody looks to be very fast indeed.
 
