@@ -53,8 +53,8 @@ Renders a template block if an expression evaluates to 'True'.
 
 Loads standard Python modules and functions into the template.
 
-    {% import moody %}
-    {% from moody import render %}
+    {% import urllib.parse %}
+    {% from urllib.parse import quote %}
     
     
 ## include
