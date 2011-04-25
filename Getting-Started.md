@@ -78,3 +78,43 @@ The template loader caches all compiled templates, so it's nice and fast.
 Make sure that directories are separated using a forward slash '/', even on Windows.
 
 Find out more in [[Template Loaders]].
+
+
+## Line macros
+
+In all the previous examples, template logic was expressed as discrete macro tags, like the following:
+
+    {% if items %}
+        <ul>
+            {% for item in items %}
+                <li>{{item}}</li>
+            {% endfor %}
+        </ul>
+    {% endif %}
+
+The above template, while easy to understand, will contain a great deal of unnecessary whitespace when rendered. This is because moody leaves all whitespace in your templates untouched. Such behaviour is typically a good thing, as there are plenty of cases when whitespace is important (plain text email, &lt;pre&gt; tags). For reference, the above template would render like this:
+
+    <ul>
+
+            <li>item 1</li>
+
+            <li>item 1</li>
+
+    </ul>
+
+However, to save bandwidth and produce easier-to-read templates, moody allows an alternative line-based syntax that creates more compact output. It looks like this:
+
+    %% if items
+        <ul>
+            %% for item in items
+                <li>{{item}}</li>
+            %% endfor
+        </ul>
+    %% endif
+
+The above template would render as follows:
+
+    <ul>
+            <li>item 1</li>
+            <li>item 1</li>
+    </ul>
