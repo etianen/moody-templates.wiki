@@ -7,7 +7,7 @@
     
 Here's a more complex template:
 
-    >>> TEMPLATE = """
+    >>> template = """
             <h1>{{title}}</h1>
             <ul>
                 {% for item in items %}
@@ -16,7 +16,7 @@ Here's a more complex template:
             </ul>
         """
         
-    >>> moody.render(TEMPLATE, title="Hello world", items=["foo", "bar"])
+    >>> moody.render(template, title="Hello world", items=["foo", "bar"])
     
 The above template would be rendered as:
 
