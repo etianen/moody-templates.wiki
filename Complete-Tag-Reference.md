@@ -65,7 +65,7 @@ Includes the content of one template in another.
     
 To include another template by name, you must have loaded the template from a [template loader][].
 
-[template loader]: http://github.com/etianen/wiki/template-loaders
+[template loader]: https://github.com/etianen/moody-templates/wiki/Template-Loaders
     
  
 ## print
